@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Klangfuzzis - GitHub Dark
 @namespace      github.com/lappesj/klangfuzzis-github-dark
-@version        1.0.1
+@version        1.0.2
 @description    High-contrast GitHub Dark theme for klangfuzzis.de (XenForo 2.3)
 @author         lappesj
 @homepageURL    https://github.com/lappesj/klangfuzzis-github-dark
@@ -315,7 +315,7 @@
     }
 
     .block-footer {
-        background: var(--kf-bg-elevated);
+        background: var(--kf-bg-surface);
         color: var(--kf-fg-muted);
         border-top: 1px solid var(--kf-border);
     }
@@ -327,34 +327,91 @@
     }
 
     .block-tabHeader {
-        background: var(--kf-bg-elevated);
+        background: var(--kf-bg-surface);
         color: var(--kf-fg-muted);
         border-bottom: 1px solid var(--kf-border);
     }
 
+    .block-tabHeader.block-tabHeader--memberTabs {
+        border-top: 1px solid var(--kf-border);
+        border-bottom: none;
+        border-bottom-left-radius: var(--kf-radius-inner);
+        border-bottom-right-radius: var(--kf-radius-inner);
+    }
+
     .block-tabHeader .hScroller-action.hScroller-action--start {
-        background: var(--kf-scroller-elevated-start);
+        background: var(--kf-scroller-surface-start);
         color: var(--kf-fg-muted);
     }
 
     .block-tabHeader .hScroller-action.hScroller-action--end {
-        background: var(--kf-scroller-elevated-end);
+        background: var(--kf-scroller-surface-end);
         color: var(--kf-fg-muted);
     }
 
     .block-tabHeader .tabs-tab {
         color: var(--kf-fg-muted);
+        border-bottom: 2px solid transparent;
     }
 
-    .block-tabHeader .tabs-tab:hover {
+    .block-tabHeader .tabs-tab:not(.is-readonly):hover {
         background: var(--kf-bg-hover);
         color: var(--kf-fg);
     }
 
-    .block-tabHeader .tabs-tab.is-active {
-        background: var(--kf-accent-subtle);
+    .block-tabHeader .tabs-tab.is-active,
+    .block-tabHeader .tabs > input:checked + .tabs-tab--radio {
+        background: transparent;
+        color: var(--kf-fg-bright);
+        border-color: var(--kf-accent-dot);
+        font-weight: 600;
+    }
+
+    .memberHeader-main {
+        background: var(--kf-bg-surface);
+        border-bottom: 1px solid var(--kf-border);
+        border-radius: var(--kf-radius-inner) var(--kf-radius-inner) 0 0;
+    }
+
+    .memberHeader-name {
+        color: var(--kf-fg-bright);
+        font-weight: 600;
+    }
+
+    .memberHeader-nameChangeIndicator,
+    .memberHeader-nameChangeIndicator:hover,
+    .memberHeader-blurb {
+        color: var(--kf-fg-muted);
+    }
+
+    .memberHeader-separator {
+        border-top: 1px solid var(--kf-border-muted);
+    }
+
+    .memberHeader-stats .pairs > dd,
+    .memberHeader-stats .pairs > dd a {
+        color: var(--kf-fg-bright);
+        font-weight: 600;
+    }
+
+    .memberHeader-stats .pairs > dd a:hover {
+        color: var(--kf-accent-hover);
+    }
+
+    .memberHeader-avatar .avatar {
+        border-radius: var(--kf-radius);
+    }
+
+    .memberOverviewBlock-seeMore {
+        background: var(--kf-bg-elevated);
         color: var(--kf-fg);
-        border-color: var(--kf-accent-emphasis);
+        border: 1px solid var(--kf-border);
+        border-radius: var(--kf-radius-sm);
+    }
+
+    .memberOverviewBlock-seeMore:hover {
+        background: var(--kf-bg-hover);
+        border-color: var(--kf-border-emphasis);
     }
 
     .block-row {
@@ -935,7 +992,7 @@
 
     .button.button--link,
     a.button.button--link {
-        background: var(--kf-bg-surface);
+        background: var(--kf-bg-elevated);
         color: var(--kf-fg);
         border: 1px solid var(--kf-border);
     }
