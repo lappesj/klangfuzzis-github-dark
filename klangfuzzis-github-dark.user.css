@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Klangfuzzis - GitHub Dark
 @namespace      github.com/lappesj/klangfuzzis-github-dark
-@version        1.0.5
+@version        1.0.6
 @description    High-contrast GitHub Dark theme for klangfuzzis.de (XenForo 2.3)
 @author         lappesj
 @homepageURL    https://github.com/lappesj/klangfuzzis-github-dark
@@ -185,20 +185,45 @@
         box-shadow: var(--kf-shadow);
     }
 
-    .p-navgroup {
-        background: transparent;
+    .p-nav-opposite {
+        align-self: center;
+    }
+
+    .p-navgroup,
+    .p-navSticky.is-sticky .p-nav .p-account {
+        background: var(--kf-bg-surface);
+        border: 1px solid var(--kf-border);
+        border-radius: var(--kf-radius);
     }
 
     .p-navgroup-link {
         background: transparent;
         color: var(--kf-fg);
-        border-left-color: var(--kf-border-muted);
+        padding: 5px 10px;
+        border-left: 1px solid var(--kf-border);
+    }
+
+    .p-navgroup-link:first-of-type,
+    .p-navgroup-link:first-of-type.p-navgroup-link--whatsnew + .p-navgroup-link {
+        border-left: none;
+        border-top-left-radius: var(--kf-radius-inner);
+        border-bottom-left-radius: var(--kf-radius-inner);
+    }
+
+    .p-navgroup-link:last-of-type {
+        border-top-right-radius: var(--kf-radius-inner);
+        border-bottom-right-radius: var(--kf-radius-inner);
+    }
+
+    .p-navgroup-link.badgeContainer {
+        opacity: 1;
     }
 
     .p-navgroup-link:hover,
     .p-navgroup-link.is-menuOpen {
         background: var(--kf-bg-hover);
         color: var(--kf-accent-hover);
+        box-shadow: none;
     }
 
     .p-sectionLinks {
