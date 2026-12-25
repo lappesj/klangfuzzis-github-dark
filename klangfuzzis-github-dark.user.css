@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Klangfuzzis - GitHub Dark
 @namespace      github.com/lappesj/klangfuzzis-github-dark
-@version        1.0.9
+@version        1.0.10
 @description    High-contrast GitHub Dark theme for klangfuzzis.de (XenForo 2.3)
 @author         lappesj
 @homepageURL    https://github.com/lappesj/klangfuzzis-github-dark
@@ -1051,15 +1051,46 @@
         color: var(--kf-accent-hover);
     }
 
-    .actionBar-action {
-        color: var(--kf-fg-muted);
-        border-radius: var(--kf-radius-sm);
+    .actionBar-set.actionBar-set--internal {
+        margin-left: 0;
     }
 
-    .actionBar-action:hover {
-        background: var(--kf-bg-hover);
+    .actionBar-set.actionBar-set--external {
+        margin-right: 0;
+    }
+
+    .actionBar-action:not(.actionBar-action--inlineMod) {
+        background: var(--kf-bg-elevated);
         color: var(--kf-fg);
+        border: 1px solid var(--kf-border);
+        border-radius: var(--kf-radius);
+        padding: 4px 10px;
+    }
+
+    .comment-actionBar .actionBar-action:not(.actionBar-action--inlineMod) {
+        padding: 2px 8px;
+    }
+
+    .actionBar-action:not(.actionBar-action--inlineMod):hover,
+    .actionBar-action.actionBar-action--view:hover,
+    .actionBar-action.actionBar-action--view:active,
+    .actionBar-action.actionBar-action--view:focus {
+        background: var(--kf-bg-hover);
+        color: var(--kf-accent-hover);
+        border-color: var(--kf-border-emphasis);
         text-decoration: none;
+    }
+
+    .actionBar-action.actionBar-action--mq.is-selected {
+        background: var(--kf-accent-subtle);
+        color: var(--kf-accent-hover);
+        border-color: var(--kf-accent-emphasis);
+    }
+
+    .actionBar-action.actionBar-action--view {
+        background: var(--kf-bg-elevated);
+        color: var(--kf-fg);
+        border: 1px solid var(--kf-border);
     }
 
     .bbCodeBlock,
