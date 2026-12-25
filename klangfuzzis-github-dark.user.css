@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Klangfuzzis - GitHub Dark
 @namespace      github.com/lappesj/klangfuzzis-github-dark
-@version        1.0.3
+@version        1.0.4
 @description    High-contrast GitHub Dark theme for klangfuzzis.de (XenForo 2.3)
 @author         lappesj
 @homepageURL    https://github.com/lappesj/klangfuzzis-github-dark
@@ -148,12 +148,13 @@
 
     .p-nav-list .p-navEl {
         color: var(--kf-fg);
+        font-weight: 500;
         border-radius: var(--kf-radius) var(--kf-radius) 0 0;
     }
 
-    .p-nav-list .p-navEl:not(.is-selected):hover,
-    .p-nav-list .p-navEl:not(.is-selected) .p-navEl-link:hover,
-    .p-nav-list .p-navEl:not(.is-selected) .p-navEl-splitTrigger:hover {
+    .p-nav-list .p-navEl:not(.is-selected):not(.is-menuOpen):hover,
+    .p-nav-list .p-navEl:not(.is-selected):not(.is-menuOpen) .p-navEl-link:hover,
+    .p-nav-list .p-navEl:not(.is-selected):not(.is-menuOpen) .p-navEl-splitTrigger:hover {
         background: var(--kf-bg-hover);
         color: var(--kf-accent-hover);
     }
@@ -161,7 +162,16 @@
     .p-nav-list .p-navEl.is-selected {
         background: var(--kf-bg-surface);
         color: var(--kf-fg-bright);
-        border-top: 2px solid var(--kf-accent-emphasis);
+        font-weight: 500;
+        box-shadow: inset 0 2px 0 var(--kf-accent-emphasis);
+    }
+
+    .p-nav-list .p-navEl.is-selected .p-navEl-link.p-navEl-link--splitMenu {
+        padding-right: 1.875px;
+    }
+
+    .p-nav-list .p-navEl.is-selected .p-navEl-splitTrigger {
+        display: block;
     }
 
     .p-nav-list .p-navEl.is-selected .p-navEl-link,
@@ -172,6 +182,7 @@
     .p-nav-list .p-navEl.is-menuOpen {
         background: var(--kf-bg-surface);
         color: var(--kf-fg-bright);
+        box-shadow: var(--kf-shadow);
     }
 
     .p-navgroup {
@@ -365,6 +376,46 @@
         color: var(--kf-fg-bright);
         border-color: var(--kf-accent-dot);
         font-weight: 600;
+    }
+
+    .tabs--standalone {
+        background: var(--kf-bg-surface);
+        color: var(--kf-fg);
+        border: 1px solid var(--kf-border);
+        border-radius: var(--kf-radius);
+    }
+
+    .tabs--standalone .tabs-tab {
+        color: var(--kf-fg);
+        border-bottom: 2px solid transparent;
+    }
+
+    .tabs--standalone .tabs-tab:hover {
+        background: var(--kf-bg-hover);
+        color: var(--kf-accent-hover);
+    }
+
+    .tabs--standalone .tabs-tab.is-active {
+        background: transparent;
+        color: var(--kf-fg-bright);
+        border-color: var(--kf-accent-dot);
+        font-weight: 600;
+    }
+
+    .tabs--standalone .hScroller-action {
+        color: var(--kf-fg-muted);
+    }
+
+    .tabs--standalone .hScroller-action:hover {
+        color: var(--kf-fg);
+    }
+
+    .tabs--standalone .hScroller-action.hScroller-action--start {
+        background: var(--kf-scroller-surface-start);
+    }
+
+    .tabs--standalone .hScroller-action.hScroller-action--end {
+        background: var(--kf-scroller-surface-end);
     }
 
     .memberHeader-main {
