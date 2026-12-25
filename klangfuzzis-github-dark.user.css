@@ -1,7 +1,7 @@
-﻿/* ==UserStyle==
+/* ==UserStyle==
 @name           Klangfuzzis - GitHub Dark
 @namespace      github.com/lappesj/klangfuzzis-github-dark
-@version        1.0.0
+@version        1.0.1
 @description    High-contrast GitHub Dark theme for klangfuzzis.de (XenForo 2.3)
 @author         lappesj
 @homepageURL    https://github.com/lappesj/klangfuzzis-github-dark
@@ -537,20 +537,24 @@
         color: var(--kf-fg-muted);
     }
 
+    a.structItem-title,
     .structItem-title a:not(.labelLink) {
         color: var(--kf-fg-muted);
         font-weight: 400;
     }
 
+    a.structItem-title:hover,
     .structItem-title a:not(.labelLink):hover {
         color: var(--kf-accent-hover);
     }
 
+    .is-unread a.structItem-title,
     .is-unread .structItem-title a:not(.labelLink) {
         color: var(--kf-fg-bright);
         font-weight: 600;
     }
 
+    .is-unread a.structItem-title::before,
     .is-unread .structItem-title a:not(.labelLink)::before {
         content: "";
         display: inline-block;
@@ -567,7 +571,8 @@
     .structItem-minor,
     .structItem-minor a,
     .structItem-cell--meta,
-    .structItem-cell--latest {
+    .structItem-cell--latest,
+    .structItem-cell--latest a {
         color: var(--kf-fg-muted);
     }
 
@@ -1140,6 +1145,15 @@
 
     .menu-row.menu-row--highlighted {
         background: var(--kf-accent-subtle);
+    }
+
+    .alert.is-unread {
+        background: var(--kf-bg-surface);
+        color: var(--kf-fg-bright);
+    }
+
+    .is-unread .alertToggler-icon {
+        color: var(--kf-accent-dot);
     }
 
     .menu-row.menu-row--clickable:hover {
