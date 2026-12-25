@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Klangfuzzis - GitHub Dark
 @namespace      github.com/lappesj/klangfuzzis-github-dark
-@version        1.0.7
+@version        1.0.8
 @description    High-contrast GitHub Dark theme for klangfuzzis.de (XenForo 2.3)
 @author         lappesj
 @homepageURL    https://github.com/lappesj/klangfuzzis-github-dark
@@ -74,6 +74,18 @@
 
     a:hover {
         color: var(--kf-accent-hover);
+    }
+
+    a.username {
+        color: var(--kf-fg);
+    }
+
+    a.username:hover {
+        color: var(--kf-accent-hover);
+    }
+
+    .username--invisible {
+        color: var(--kf-fg-muted);
     }
 
     ::selection {
@@ -485,8 +497,14 @@
         border-radius: var(--kf-radius-sm);
     }
 
-    .memberOverviewBlock-seeMore:hover {
+    .memberOverviewBlock-seeMore a {
+        color: var(--kf-fg);
+    }
+
+    .memberOverviewBlock-seeMore:hover,
+    .memberOverviewBlock-seeMore:hover a {
         background: var(--kf-bg-hover);
+        color: var(--kf-accent-hover);
         border-color: var(--kf-border-emphasis);
     }
 
