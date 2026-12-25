@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Klangfuzzis - GitHub Dark
 @namespace      github.com/lappesj/klangfuzzis-github-dark
-@version        1.0.4
+@version        1.0.5
 @description    High-contrast GitHub Dark theme for klangfuzzis.de (XenForo 2.3)
 @author         lappesj
 @homepageURL    https://github.com/lappesj/klangfuzzis-github-dark
@@ -812,6 +812,59 @@
         background: var(--kf-bg-surface);
         border-top-right-radius: var(--kf-radius-inner);
         border-bottom-right-radius: var(--kf-radius-inner);
+    }
+
+    .message--simple .message-cell.message-cell--user,
+    .message--quickReply .message-cell.message-cell--user {
+        background: var(--kf-bg-surface);
+        border-right: none;
+    }
+
+    .message--simple .message-attribution .username {
+        color: var(--kf-fg-bright);
+        font-weight: 600;
+    }
+
+    .message--simple .message-attribution .username:hover {
+        color: var(--kf-accent-hover);
+    }
+
+    .message-responseRow {
+        background: var(--kf-bg-canvas);
+        color: var(--kf-fg);
+        border: 1px solid var(--kf-border);
+    }
+
+    .message-responseRow:first-child {
+        border-top-left-radius: var(--kf-radius);
+        border-top-right-radius: var(--kf-radius);
+    }
+
+    .message-responseRow:last-child {
+        border-bottom-left-radius: var(--kf-radius);
+        border-bottom-right-radius: var(--kf-radius);
+    }
+
+    .message-responseRow .input,
+    .message-responseRow textarea.input {
+        background: var(--kf-bg-surface);
+    }
+
+    .comment-user {
+        color: var(--kf-fg-bright);
+    }
+
+    .comment-user:hover {
+        color: var(--kf-accent-hover);
+    }
+
+    .comment-body {
+        color: var(--kf-fg);
+    }
+
+    .comment-note,
+    .comment-actionBar .actionBar-set {
+        color: var(--kf-fg-muted);
     }
 
     .message-userArrow {
