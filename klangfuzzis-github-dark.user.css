@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name           Klangfuzzis - GitHub Dark
 @namespace      github.com/lappesj/klangfuzzis-github-dark
-@version        1.0.6
+@version        1.0.7
 @description    High-contrast GitHub Dark theme for klangfuzzis.de (XenForo 2.3)
 @author         lappesj
 @homepageURL    https://github.com/lappesj/klangfuzzis-github-dark
@@ -505,6 +505,50 @@
 
     .block-row.block-row--clickable:hover {
         background: var(--kf-bg-hover);
+    }
+
+    .blockLink,
+    .blockLinkSplitToggle-link,
+    .blockLinkSplitToggle-toggle {
+        color: var(--kf-fg);
+    }
+
+    .blockLink:hover,
+    .blockLinkSplitToggle:hover {
+        background: var(--kf-bg-hover);
+        color: var(--kf-accent-hover);
+    }
+
+    .blockLinkSplitToggle:hover .blockLinkSplitToggle-link,
+    .blockLinkSplitToggle:hover .blockLinkSplitToggle-toggle {
+        color: var(--kf-accent-hover);
+    }
+
+    .blockLink.is-selected,
+    .blockLinkSplitToggle.is-selected {
+        background: var(--kf-bg-surface);
+        color: var(--kf-fg-bright);
+        border-left-color: var(--kf-accent-dot);
+        font-weight: 600;
+    }
+
+    .blockLinkSplitToggle.is-selected .blockLinkSplitToggle-link {
+        color: var(--kf-fg-bright);
+        border-left-color: var(--kf-accent-dot);
+    }
+
+    .blockLink-desc {
+        color: var(--kf-fg-muted);
+    }
+
+    .block-container:not(.block-container--noStripRadius) > .block-body:first-child > .blockLink:first-child {
+        border-top-left-radius: var(--kf-radius-inner);
+        border-top-right-radius: var(--kf-radius-inner);
+    }
+
+    .block-container:not(.block-container--noStripRadius) > .block-body:last-child > .blockLink:last-child {
+        border-bottom-left-radius: var(--kf-radius-inner);
+        border-bottom-right-radius: var(--kf-radius-inner);
     }
 
     .block-formSectionHeader {
