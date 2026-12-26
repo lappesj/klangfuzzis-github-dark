@@ -28,6 +28,16 @@ All screenshots use synthetic demo accounts and posts with no real forum user da
 2. Install the [Stylus](https://add0n.com/stylus.html) browser extension.
 3. Open [klangfuzzis-github-dark.user.css](https://raw.githubusercontent.com/lappesj/klangfuzzis-github-dark/main/klangfuzzis-github-dark.user.css) and click **Install style**. You can also paste the file contents into Stylus in UserCSS mode.
 
+## Install on iOS (Safari + Userscripts)
+
+1. Install the free open-source [Userscripts](https://apps.apple.com/app/userscripts/id1463298887) app from the App Store.
+2. Open the Userscripts app once and select a script folder (for example in iCloud Drive).
+3. In iOS **Settings > Safari > Extensions > Userscripts**, enable the extension and grant access for `klangfuzzis.de`.
+4. Open [klangfuzzis-github-dark.user.js](https://raw.githubusercontent.com/lappesj/klangfuzzis-github-dark/main/ios/klangfuzzis-github-dark.user.js) in Safari, tap the Userscripts extension icon in the address bar, and tap **Install** (or save the file directly into your Userscripts folder).
+5. Switch the forum footer style chooser on `klangfuzzis.de` to **Klangfuzzi Dark**.
+
+The loader pulls `klangfuzzis-github-dark.user.css` directly from this repository, caches it in `localStorage` for instant loads, checks for updates every 10 minutes, and sets Safari's `theme-color` to `#010409`.
+
 ## Local preview and verification
 
 Run the contrast and token check:
